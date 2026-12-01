@@ -36,6 +36,7 @@ jobs:
           cp -R the-remarried-empress _site/the-remarried-empress
           cp -R moonlit-empress _site/moonlit-empress
           cp -R sweet-universe _site/sweet-universe
+          cp -R the-gentle-reset _site/the-gentle-reset
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload site files
